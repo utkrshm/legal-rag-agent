@@ -17,6 +17,11 @@ from prompts import SYSTEM_PROMPT, PROMPT_WITH_CONTEXT, PROMPT_WITHOUT_CONTEXT
 from dotenv import load_dotenv
 load_dotenv()
 
+LIBRARY_NAME = os.getenv("LIBRARY_NAME", "legal_library")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
+VECTOR_DB = os.getenv("VECTOR_DB", "faiss")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "mini-lm-sbert")
+
 global client
 client = Groq()
 
